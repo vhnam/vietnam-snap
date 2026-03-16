@@ -1,0 +1,39 @@
+{
+    "data": [
+        {
+            "id": "2497d4bb-c43b-4275-b2ad-221174610e7e",
+            "award": "Giải Nhất",
+            "author": "Vũ Bích Hà",
+            "title": "Lễ dựng nêu",
+            "image": "https://drive.google.com/thumbnail?id=18lezO5BdVOIcZGJbfEn7kTkkjNYVAAjG&sz=s800"
+        },
+        {
+            "id": "d7945ba6-f0d5-48a9-81b4-e0a59f009b1d",
+            "award": "Giải Nhì",
+            "author": "Lê Tấn Thanh",
+            "title": "Hạnh phúc tuổi già",
+            "image": "https://drive.google.com/thumbnail?id=1-h3Ssofgj6JJJaBvPrqC4aq1fBPzrt9o&sz=s800"
+        },
+        {
+            "id": "6dffaf19-1a3b-4dc2-aa49-d9b2d238f4b7",
+            "award": "Giải Ba",
+            "author": "Phan Huy",
+            "title": "Độc đáo tục cướp trái hội làng Tuân Lục",
+            "image": "https://drive.google.com/thumbnail?id=1gFS-Ou3-_rYD_Xhx8I81YwrSB9JWcxdU&sz=s800"
+        },
+        {
+            "id": "2b3faa4b-37a7-4d08-a94e-594885e4068a",
+            "award": "Giải Yêu Thích Nhất",
+            "author": "Đinh Văn Quốc Thanh",
+            "title": "Tết về nhà",
+            "image": "https://drive.google.com/thumbnail?id=1SeLFwifcDIrJyyiODyMO0sKpcx4t4ivc&sz=s800"
+        },
+        {
+            "id": "51550521-6229-486e-82c0-9a5e774d866f",
+            "award": "Giải Bình Chọn Tại Sự Kiện",
+            "author": "Đoàn Ngọc Thịnh",
+            "title": "Nhịp sóng chiều Đà Nẵng",
+            "image": "https://drive.google.com/thumbnail?id=15Ijr1RGLizdAMVweY0pzkCO2ViyH9uZA&sz=s800"
+        }
+    ]
+}
